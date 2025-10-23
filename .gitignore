@@ -1,0 +1,27 @@
+# build
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+
+# Others (ชั่วคราว/แคช)
+*.log
+*.tmp
+*.cache
+
+# รันไทม์ที่ dotnet สร้าง
+*.deps.json
+*.runtimeconfig.json
+
+# ถ้าไม่อยาก commit การตั้งค่าเฉพาะเครื่อง VS Code ให้ uncomment บรรทัดนี้
+# .vscode/
