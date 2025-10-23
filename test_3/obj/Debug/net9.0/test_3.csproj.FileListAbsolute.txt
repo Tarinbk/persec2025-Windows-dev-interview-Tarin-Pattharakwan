@@ -1,0 +1,14 @@
+C:\Projects\Persec_test\test_3\bin\Debug\net9.0\test_3.exe
+C:\Projects\Persec_test\test_3\bin\Debug\net9.0\test_3.deps.json
+C:\Projects\Persec_test\test_3\bin\Debug\net9.0\test_3.runtimeconfig.json
+C:\Projects\Persec_test\test_3\bin\Debug\net9.0\test_3.dll
+C:\Projects\Persec_test\test_3\bin\Debug\net9.0\test_3.pdb
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\test_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\test_3.AssemblyInfoInputs.cache
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\test_3.AssemblyInfo.cs
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\test_3.csproj.CoreCompileInputs.cache
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\test_3.dll
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\refint\test_3.dll
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\test_3.pdb
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\test_3.genruntimeconfig.cache
+C:\Projects\Persec_test\test_3\obj\Debug\net9.0\ref\test_3.dll
